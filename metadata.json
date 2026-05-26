@@ -1,0 +1,10 @@
+{
+  "name": "HealthSathi",
+  "description": "Your AI Health Companion for Safer Living - A modern, highly accessible AI-powered preventive healthcare app designed for elderly users and their supporting families.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
